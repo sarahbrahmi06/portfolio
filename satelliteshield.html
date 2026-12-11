@@ -383,7 +383,7 @@
         </div>
 
         <div class="report-btn-wrap">
-            <a href="reports/satelliteshield-report.pdf" class="report-btn" target="_blank" rel="noopener">
+            <a href="satelliteshield-assets/reports/satelliteshield-report.pdf" class="report-btn" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                 Read the Research Paper (PDF)
             </a>
@@ -457,15 +457,15 @@
             </p>
             <div class="fig-grid cols-3">
                 <div class="screenshot-img">
-                    <a href="images/satelliteshield-confusion-rf.png" target="_blank" rel="noopener"><img src="images/satelliteshield-confusion-rf.png" alt="Random Forest confusion matrix on the blocked test split" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-confusion-rf.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-confusion-rf.png" alt="Random Forest confusion matrix on the blocked test split" /></a>
                     <div class="caption">Random Forest</div>
                 </div>
                 <div class="screenshot-img">
-                    <a href="images/satelliteshield-confusion-xgb.png" target="_blank" rel="noopener"><img src="images/satelliteshield-confusion-xgb.png" alt="XGBoost confusion matrix on the blocked test split" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-confusion-xgb.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-confusion-xgb.png" alt="XGBoost confusion matrix on the blocked test split" /></a>
                     <div class="caption">XGBoost</div>
                 </div>
                 <div class="screenshot-img">
-                    <a href="images/satelliteshield-confusion-lr.png" target="_blank" rel="noopener"><img src="images/satelliteshield-confusion-lr.png" alt="Logistic Regression confusion matrix on the blocked test split" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-confusion-lr.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-confusion-lr.png" alt="Logistic Regression confusion matrix on the blocked test split" /></a>
                     <div class="caption">Logistic Regression</div>
                 </div>
             </div>
@@ -482,7 +482,7 @@
                 <tr><td>Logistic Regression</td><td class="value">1.000</td><td class="value">0.238</td><td class="value">0.762</td></tr>
             </table>
             <div class="screenshot-img light">
-                <a href="images/satelliteshield-tradeoff.png" target="_blank" rel="noopener"><img src="images/satelliteshield-tradeoff.png" alt="Clean versus shifted macro F1, and shifted macro F1 against model size" /></a>
+                <a href="satelliteshield-assets/images/satelliteshield-tradeoff.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-tradeoff.png" alt="Clean versus shifted macro F1, and shifted macro F1 against model size" /></a>
                 <div class="caption">Left: clean vs. shifted-data macro F1. Right: shifted-data macro F1 against serialised model size (log axis).</div>
             </div>
             <p>
@@ -525,7 +525,7 @@
                 SHAP <code>TreeExplainer</code> on the Random Forest shows that <strong>memory counters dominate in every class</strong>, followed by message-timing features. Class-specific signals also appear: unique message IDs matter for class 3, and average message length for class 4.
             </p>
             <div class="screenshot-img light">
-                <a href="images/satelliteshield-shap-importance.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-importance.png" alt="Random Forest global SHAP feature importance" /></a>
+                <a href="satelliteshield-assets/images/satelliteshield-shap-importance.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-importance.png" alt="Random Forest global SHAP feature importance" /></a>
                 <div class="caption">Random Forest global feature importance (mean |SHAP| across all classes).</div>
             </div>
             <table class="results-table">
@@ -542,23 +542,23 @@
             <p>Per-class beeswarm summaries (each point is a test record, colour is the feature value, horizontal position is the SHAP value). Click any plot to open it full size.</p>
             <div class="fig-grid cols-2">
                 <div class="screenshot-img light">
-                    <a href="images/satelliteshield-shap-class-0.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-class-0.png" alt="SHAP beeswarm summary for class 0" loading="lazy" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-shap-class-0.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-class-0.png" alt="SHAP beeswarm summary for class 0" loading="lazy" /></a>
                     <div class="caption">Class 0</div>
                 </div>
                 <div class="screenshot-img light">
-                    <a href="images/satelliteshield-shap-class-1.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-class-1.png" alt="SHAP beeswarm summary for class 1" loading="lazy" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-shap-class-1.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-class-1.png" alt="SHAP beeswarm summary for class 1" loading="lazy" /></a>
                     <div class="caption">Class 1</div>
                 </div>
                 <div class="screenshot-img light">
-                    <a href="images/satelliteshield-shap-class-2.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-class-2.png" alt="SHAP beeswarm summary for class 2" loading="lazy" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-shap-class-2.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-class-2.png" alt="SHAP beeswarm summary for class 2" loading="lazy" /></a>
                     <div class="caption">Class 2</div>
                 </div>
                 <div class="screenshot-img light">
-                    <a href="images/satelliteshield-shap-class-3.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-class-3.png" alt="SHAP beeswarm summary for class 3" loading="lazy" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-shap-class-3.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-class-3.png" alt="SHAP beeswarm summary for class 3" loading="lazy" /></a>
                     <div class="caption">Class 3</div>
                 </div>
                 <div class="screenshot-img light">
-                    <a href="images/satelliteshield-shap-class-4.png" target="_blank" rel="noopener"><img src="images/satelliteshield-shap-class-4.png" alt="SHAP beeswarm summary for class 4" loading="lazy" /></a>
+                    <a href="satelliteshield-assets/images/satelliteshield-shap-class-4.png" target="_blank" rel="noopener"><img src="satelliteshield-assets/images/satelliteshield-shap-class-4.png" alt="SHAP beeswarm summary for class 4" loading="lazy" /></a>
                     <div class="caption">Class 4</div>
                 </div>
             </div>
@@ -613,7 +613,7 @@
 
         <div class="blog-footer">
             <a href="index.html#projects" class="btn btn-ghost">← Back to Projects</a>
-            <a href="reports/satelliteshield-report.pdf" class="btn btn-grad" target="_blank" rel="noopener">📄 Research Paper</a>
+            <a href="satelliteshield-assets/reports/satelliteshield-report.pdf" class="btn btn-grad" target="_blank" rel="noopener">📄 Research Paper</a>
             <!-- When the code repository is public, add:
             <a href="https://github.com/sarahbrahmi06/YOUR-REPO-NAME" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub →</a> -->
         </div>
