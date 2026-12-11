@@ -1147,6 +1147,28 @@
         <h3 style="font-family:'Orbitron',monospace; font-size:1.15rem; color:var(--rose); margin:3rem 0 1.5rem; letter-spacing:.05em;">Featured Projects</h3>
         <div class="projects-grid">
 
+            <!-- SatelliteShield -->
+            <div class="proj reveal">
+                <div class="proj-header ph-c1">
+                    <span class="proj-label">SatelliteShield IDS</span>
+                    <span class="proj-featured">Research</span>
+                </div>
+                <div class="proj-body">
+                    <p class="proj-desc">Explainable, resource-aware intrusion detection on simulated CubeSat telemetry (CuCD-ID, NOS3/cFS). Compares Random Forest, XGBoost and Logistic Regression using a leakage-aware blocked split, SHAP explanations, model-size and latency measurements, and a distribution-shift stress test.</p>
+                    <div class="proj-results">
+                        <strong>Results:</strong> All three models reach macro F1 1.000 on the clean held-out split, so clean accuracy cannot rank them. On the shifted telemetry F1 falls to 0.64 (RF), 0.63 (XGBoost) and 0.24 (LR), while SHAP top-10 rankings stay 9&ndash;10 of 10 identical, showing that stable explanations do not guarantee a working detector.
+                    </div>
+                    <div class="proj-contribution">
+                        <strong>My contribution:</strong> Individual research project · leakage audit · blocked temporal split · SHAP analysis · robustness and efficiency evaluation · paper
+                    </div>
+                    <p class="proj-stack">Python · scikit-learn · XGBoost · SHAP · CuCD-ID · NOS3/cFS</p>
+                    <div class="proj-links">
+                        <a href="satelliteshield.html" class="pl pl-demo">Read More</a>
+                        <a href="reports/satelliteshield-report.pdf" class="pl pl-gh" target="_blank" rel="noopener">Paper (PDF)</a>
+                    </div>
+                </div>
+            </div>
+
             <!-- WormLocker -->
             <div class="proj reveal">
                 <div class="proj-header ph-c2">
