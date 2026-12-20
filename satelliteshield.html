@@ -585,14 +585,14 @@
                 <li><strong>Diagnostic subset.</strong> The 11-feature Logistic Regression result used knowledge of the shifted file.</li>
             </ul>
 
-            <h2>Next Steps</h2>
+            <h2>What I'd Do Next</h2>
+            <p>The results raise more questions than they settle, so the next round is about making the numbers trustworthy before adding anything new.</p>
             <ol>
-                <li>Repeat experiments over multiple seeds and report confidence intervals.</li>
-                <li>Validate on a separate simulation run or an independent spacecraft dataset.</li>
-                <li>Verify the temporal gap against the maximum feature-window horizon.</li>
-                <li>Run feature-group ablations with a selection protocol that does not inspect the stress-test file.</li>
-                <li>Re-measure all models under identical hardware, threading and batch conditions.</li>
-                <li>Pair SHAP with explicit input-drift and predictive-health monitoring.</li>
+                <li><strong>Rerun everything over several seeds.</strong> Random Forest went from 0.644 to 0.526 on a single retrain, so I can't yet say how far any shifted-file number can be trusted. I want means and confidence intervals.</li>
+                <li><strong>Test on data the models have never seen.</strong> Everything so far comes from one simulated run. A second run, or a different spacecraft dataset, would show what actually survives.</li>
+                <li><strong>Fix my own shortcuts.</strong> I haven't checked the 50-record gap against the longest window, and I chose the 11-feature Logistic Regression subset after looking at the shifted file. I'd redo both properly.</li>
+                <li><strong>Time the models on equal terms.</strong> The latency figures come from different machines. I'd measure all three the same way, ideally on something closer to flight hardware.</li>
+                <li><strong>Pair SHAP with a drift check.</strong> The explanations stayed calm while accuracy fell, so a drift alarm running next to them may be what catches the failure.</li>
             </ol>
 
             <div class="highlight-box">
